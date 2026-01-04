@@ -1,16 +1,71 @@
-## Hi there 👋
+# 👋 你好，我是 AlanNiew！
 
-<!--
-**AlanNiew/AlanNiew** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+欢迎来到我的 GitHub 主页！我是一名对技术充满热情的开发者，尤其专注于 **Java 后端开发**，同时也在不断探索和扩展我的技术栈。
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ 技术栈与兴趣
+
+### 🔭 目前专注
+- **Java 后端开发** – 熟悉 Spring Boot、Spring Cloud、MyBatis 等主流框架
+- **系统设计与架构** – 微服务、分布式系统、高并发处理
+- **数据库优化** – MySQL、Redis、Elasticsearch
+
+### 🌱 正在学习
+- **Python** – 用于数据分析、自动化脚本及AI相关实验
+- **前端技术** – Vue.js、React 基础，以实现全栈能力
+- **人工智能** – 机器学习、深度学习基础，关注AI在业务中的应用
+
+### ⚡ 技术观点
+我相信 **AI 人工智能是未来的重要发展方向**，正在探索如何将 AI 与传统后端开发结合，创造更智能的系统。
+
+---
+
+## 📚 非技术生活
+
+### 🎵 爱好听音乐
+- 喜欢轻音乐、古典、以及一些独立音乐
+- 编程时常常需要背景音乐来保持专注
+
+### 📖 热爱阅读
+- **文学类**：余华、马尔克斯（《百年孤独》是最爱之一）
+- **社科/思想类**：《毛泽东选集》等经典，喜欢思考社会与历史
+- **技术类**：持续阅读架构、设计模式、算法相关书籍
+
+### ♟️ 2026 新爱好：中国象棋
+- 最近迷上了下象棋，喜欢其中的策略与思考过程
+- 欢迎同样喜欢象棋的朋友一起交流！
+
+---
+
+## 🤝 合作与交流
+
+- 👯 我希望在 **开源项目**、**技术创新** 或 **AI 应用实践** 方面寻找合作机会
+- 💬 欢迎和我讨论 **Java 后端开发**、**系统架构**、**读书心得** 或 **象棋战术** 等话题
+- 📫 如何联系我：
+  - GitHub：[AlanNiew](https://github.com/AlanNiew)
+  - 邮箱：southwind9984@gmail.com
+
+---
+
+## 📈 GitHub 数据概览
+
+![stats1](https://github-readme-stats.vercel.app/api?username=AlanNiew&show_icons=true&theme=radical)
+![stats2](https://github-readme-stats.vercel.app/api/top-langs/?username=AlanNiew&layout=compact&theme=radical)
+
+---
+
+## 🎯 今年目标
+
+1. 最近学习 RPC、Kafka 相关技术知识
+2. 完成一个结合AI 大模型的RAG相关项目
+3. 提升象棋水平，争取在在线平台上达到业余高级别
+
+---
+
+> “代码如诗，架构如画，生活如歌。”  
+> 保持学习，保持好奇，用技术创造价值。
+
+---
+
+⭐ 如果你喜欢我的项目或觉得我的个人介绍有趣，欢迎 Star 我的仓库或关注我，我们一起进步！
